@@ -10,7 +10,7 @@ same command also works in a plain local checkout.
 import os
 
 EXCUSE = (
-    "Sorry, I read it while holding a hot casserole, put my phone "
+    "Sorry, I read it while juggling a hot casserole, put my phone "
     "down to save dinner, and by dessert I was too ashamed to admit "
     "you had been outranked by baked pasta."
 )
